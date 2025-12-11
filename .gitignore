@@ -1,0 +1,9 @@
+venv
+augmented_data
+backup
+normalised_data
+raw_data
+ai_music_detector.pth
+*.csv
+.DS_Store
+.idea
