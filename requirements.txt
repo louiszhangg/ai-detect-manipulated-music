@@ -9,6 +9,7 @@ idna==3.11
 imageio-ffmpeg==0.6.0
 Jinja2==3.1.6
 joblib==1.5.2
+kagglehub==0.3.13
 lazy_loader==0.4
 librosa==0.11.0
 llvmlite==0.45.1
@@ -23,6 +24,7 @@ platformdirs==4.5.0
 pooch==1.8.2
 pycparser==2.23
 pydub==0.25.1
+PyYAML==6.0.3
 requests==2.32.5
 scikit-learn==1.7.2
 scipy==1.16.3
@@ -33,5 +35,6 @@ threadpoolctl==3.6.0
 torch==2.9.1
 torchaudio==2.9.1
 torchcodec==0.8.1
+tqdm==4.67.1
 typing_extensions==4.15.0
 urllib3==2.5.0

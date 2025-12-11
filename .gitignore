@@ -7,3 +7,4 @@ ai_music_detector.pth
 *.csv
 .DS_Store
 .idea
+temp_in.wav
